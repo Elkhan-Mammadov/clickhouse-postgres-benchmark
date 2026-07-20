@@ -1,0 +1,101 @@
+restaurant_id,restaurant_name,city,cuisine_type,opening_year,rating
+1,Crystal Restaurant 1,Lerik,Turkish,2005,4.6
+2,Odlar Yurdu 2,Şamaxı,Fast Food,2021,4.9
+3,Golden Fork 3,Samux,European,1999,4.8
+4,Şah Sarayı 4,Şəki,European,1995,4.4
+5,Zəfəran 5,İmişli,Azerbaijani,2009,4.6
+6,Golden Fork 6,Qusar,Azerbaijani,2025,4.4
+7,Qızıl Tac 7,Siyəzən,European,1997,4.9
+8,Qızıl Tac 8,Daşkəsən,Azerbaijani,2016,4.5
+9,Opera Cafe 9,İmişli,Fast Food,2019,3.6
+10,Caspian Cafe 10,Goranboy,European,2014,4.4
+11,Nar Restoran 11,Naxçıvan,Turkish,2006,4.9
+12,Burger Lab 12,Bakı,Asian,2018,3.5
+13,Odlar Yurdu 13,Sumqayıt,Fast Food,2022,4.9
+14,Food Point 14,Sabirabad,Fast Food,1995,4.6
+15,Elite Cafe 15,Şabran,Turkish,2005,4.3
+16,Caspian Cafe 16,Bakı,Fast Food,2014,4.8
+17,Bakı Kebab 17,Balakən,Italian,2005,4.4
+18,Central Steak House 18,Abşeron,Asian,2005,4.9
+19,Dadım 19,Şamaxı,Fast Food,1998,4.0
+20,BBQ House 20,Göyçay,European,2016,3.8
+21,Dostlar Məkanı 21,Ağsu,Fast Food,2017,4.0
+22,Ləzzət Sarayı 22,Mingəçevir,Asian,2000,4.8
+23,Vintage Restaurant 23,Ağsu,European,2016,3.8
+24,Xəzər Restoranı 24,Astara,Turkish,1999,4.2
+25,Olive Garden 25,Xocalı,Fast Food,2024,3.7
+26,Caspian Cafe 26,Kəlbəcər,Turkish,2018,3.7
+27,Family House 27,Salyan,Fast Food,2001,4.0
+28,Family House 28,Ucar,European,2002,3.9
+29,Family House 29,Ağdərə,Italian,2007,4.5
+30,Zəfəran 30,Ağsu,Italian,2015,4.0
+31,Xəzər Restoranı 31,Balakən,European,2011,3.9
+32,Göy Qurşağı 32,Siyəzən,Azerbaijani,2015,4.7
+33,Zəfəran 33,Ağcabədi,Azerbaijani,2020,4.7
+34,Qız Qalası Restoranı 34,Xocavənd,Italian,2024,4.9
+35,Mirvari Restoranı 35,Qazax,Azerbaijani,2002,3.9
+36,Mirvari Restoranı 36,Gədəbəy,Turkish,2012,3.8
+37,Sky Lounge 37,Cəlilabad,Azerbaijani,2016,4.7
+38,Dostlar Məkanı 38,Salyan,European,2014,3.5
+39,Sahil Cafe 39,Biləsuvar,Azerbaijani,1999,4.4
+40,Şərq Mətbəxi 40,Ordubad,Fast Food,1996,4.7
+41,Odlar Yurdu 41,Şamaxı,European,2005,4.0
+42,Xəzər Restoranı 42,Neftçala,Italian,2013,4.7
+43,Vintage Restaurant 43,Sumqayıt,Azerbaijani,2006,4.3
+44,Dostlar Məkanı 44,Yardımlı,Azerbaijani,2000,3.6
+45,Göy Qurşağı 45,Şəki,Azerbaijani,2002,4.3
+46,Dəniz Restoranı 46,Culfa,Fast Food,2009,4.6
+47,Sunset Restaurant 47,Oğuz,Italian,2009,4.1
+48,Odlar Yurdu 48,Qax,Fast Food,2022,4.0
+49,Buta Cafe 49,Xocavənd,Azerbaijani,2024,4.2
+50,Sahil Cafe 50,Astara,Azerbaijani,2007,4.5
+51,Bərəkət Restoranı 51,Kürdəmir,Italian,2013,5.0
+52,Riverside Cafe 52,Qusar,Azerbaijani,2003,4.3
+53,Bərəkət Restoranı 53,Beyləqan,European,2024,4.0
+54,Qız Qalası Restoranı 54,Gəncə,Asian,2002,4.7
+55,İçərişəhər Restoranı 55,Naxçıvan,Azerbaijani,2019,4.5
+56,Burger Lab 56,Yardımlı,Italian,2008,3.9
+57,Marina Restaurant 57,Daşkəsən,European,2004,3.6
+58,Şərq Mətbəxi 58,Qax,Italian,2014,3.6
+59,Buta Cafe 59,Lənkəran,Fast Food,2007,3.5
+60,Dadım 60,Balakən,European,1998,3.6
+61,Göy Qurşağı 61,Zərdab,European,2017,4.3
+62,City Burger 62,Neftçala,Italian,2007,4.4
+63,Royal Restaurant 63,Bakı,European,2025,3.5
+64,Dəniz Restoranı 64,Cəlilabad,Fast Food,1998,3.7
+65,Olive Garden 65,Yardımlı,Fast Food,2007,3.6
+66,Sky Lounge 66,Ağdaş,Azerbaijani,1996,4.4
+67,Şərq Mətbəxi 67,Ağsu,European,1995,4.3
+68,Green Garden 68,Gədəbəy,Azerbaijani,2010,3.9
+69,Qızıl Tac 69,Şamaxı,Turkish,2024,5.0
+70,Xan Süfrəsi 70,Saatlı,Fast Food,2019,4.6
+71,Dəniz Restoranı 71,Yardımlı,Turkish,2000,3.6
+72,Elite Cafe 72,Tərtər,Azerbaijani,2000,4.1
+73,Riverside Cafe 73,Yevlax,Italian,2013,4.3
+74,Pizza Time 74,Ağstafa,Italian,2012,4.9
+75,Riverside Cafe 75,Ağcabədi,Fast Food,2022,4.2
+76,Vintage Restaurant 76,Ağdərə,European,2020,3.7
+77,Sky Lounge 77,Ağstafa,Azerbaijani,2018,4.5
+78,Garden House 78,Qusar,Asian,2008,4.3
+79,Food Point 79,Samux,European,2023,4.8
+80,Qız Qalası Restoranı 80,Şirvan,Italian,2018,4.1
+81,Elite Cafe 81,Gəncə,European,2021,3.8
+82,Ləzzət Sarayı 82,Ağstafa,Azerbaijani,2015,4.5
+83,Dostlar Məkanı 83,Quba,Italian,1997,3.8
+84,Vintage Restaurant 84,Zaqatala,Fast Food,2012,4.2
+85,Caspian Cafe 85,Ağstafa,Azerbaijani,2013,4.3
+86,Green Garden 86,Xaçmaz,Fast Food,2002,3.8
+87,Family House 87,Ağstafa,Azerbaijani,2022,4.5
+88,Qız Qalası Restoranı 88,Ağstafa,Asian,1997,4.1
+89,Buta Cafe 89,Qusar,Asian,1995,4.5
+90,Central Steak House 90,Şamaxı,Turkish,2004,5.0
+91,Xan Süfrəsi 91,Babək,Fast Food,1999,3.9
+92,Bakı Kebab 92,Ağdərə,Fast Food,2004,4.9
+93,Nar Restoran 93,Gəncə,Italian,2023,3.9
+94,Golden Fork 94,Xaçmaz,European,2004,3.8
+95,Qafqaz Grill 95,Ağdərə,Turkish,2013,4.6
+96,Dadım 96,Ağdam,Asian,2019,4.7
+97,Bərəkət Restoranı 97,Ağstafa,Asian,2010,3.7
+98,Xan Süfrəsi 98,Yardımlı,Turkish,1999,4.8
+99,Olive Garden 99,Babək,Turkish,2012,4.3
+100,Dəniz Restoranı 100,Naxçıvan,Fast Food,2025,4.6

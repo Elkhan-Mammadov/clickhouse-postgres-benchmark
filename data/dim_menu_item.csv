@@ -1,0 +1,43 @@
+menu_item_id,item_name,category,calories,preparation_time,is_vegetarian,price
+1,Plov,Main Course,850,25,False,12.50
+2,Şah Plov,Main Course,980,40,False,18.00
+3,Dolma,Main Course,650,35,False,10.00
+4,Yarpaq Dolması,Main Course,620,35,False,11.00
+5,Lülə Kabab,Kebab,700,20,False,9.50
+6,Tikə Kabab,Kebab,760,20,False,11.50
+7,Toyuq Kababı,Kebab,640,18,False,9.00
+8,Quzu Kababı,Kebab,810,25,False,14.50
+9,Sac Qovurma,Main Course,920,30,False,16.00
+10,Piti,Soup,580,40,False,8.50
+11,Düşbərə,Soup,420,30,False,7.50
+12,Kufta Bozbaş,Soup,680,40,False,9.00
+13,Xəngəl,Main Course,760,25,False,11.00
+14,Qutab,Pastry,320,10,False,4.50
+15,Pendirli Qutab,Pastry,290,10,True,4.00
+16,Göyərti Qutab,Pastry,280,10,True,4.00
+17,Pizza Marqarita,Pizza,820,20,True,13.00
+18,Pepperoni Pizza,Pizza,950,20,False,15.00
+19,Vegetarian Pizza,Pizza,780,20,True,14.00
+20,Çizburger,Burger,720,15,False,9.50
+21,Chicken Burger,Burger,650,15,False,8.50
+22,Double Burger,Burger,980,18,False,12.50
+23,Kartof Fri,Side Dish,320,8,True,3.50
+24,Soğan Halqası,Side Dish,350,10,True,4.00
+25,Sezar Salatı,Salad,420,12,False,8.00
+26,Yunan Salatı,Salad,360,10,True,7.50
+27,Çoban Salatı,Salad,180,8,True,5.00
+28,Ayran,Drink,90,1,True,2.00
+29,Kola,Drink,140,1,True,3.00
+30,Fanta,Drink,150,1,True,3.00
+31,Sprite,Drink,145,1,True,3.00
+32,Su,Drink,0,1,True,1.00
+33,Çay,Drink,5,3,True,2.00
+34,Qəhvə,Drink,20,5,True,4.00
+35,Kapuçino,Drink,120,5,True,5.00
+36,Latte,Drink,180,5,True,5.50
+37,Paxlava,Dessert,430,5,True,4.50
+38,Şəkərbura,Dessert,410,5,True,4.00
+39,Badambura,Dessert,400,5,True,4.00
+40,Tiramisu,Dessert,480,8,True,7.00
+41,Cheesecake,Dessert,520,8,True,7.50
+42,Dondurma,Dessert,250,2,True,3.50
